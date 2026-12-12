@@ -38,6 +38,7 @@ Install one of the adapters:
 - [FrankenPHP](https://github.com/yiisoft/yii-runner-frankenphp)
 - [Rapira](https://github.com/yiisoft/yii-runner-rapira)
 - [RoadRunner](https://github.com/yiisoft/yii-runner-roadrunner)
+- [Swoole](https://github.com/yiisoft/yii-runner-swoole)
 
 Instantiate and run it in an entry script:
 
